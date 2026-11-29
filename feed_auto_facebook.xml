@@ -4,7 +4,7 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Fri, 27 Nov 2026 22:12:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:05:07 +0000</lastBuildDate>
     <item>
       <id>44887</id>
       <title>Kia Sportage UNICO PROPRIETARIO – HYBRID</title>
@@ -452,31 +452,6 @@
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
         <auto:value>167000</auto:value>
-        <auto:unit>KM</auto:unit>
-      </auto:mileage>
-    </item>
-    <item>
-      <id>39975</id>
-      <title>Mercedes-Benz GLA 180 UNICO PROPRIETARIO – SERVICE COMPLETO – PREZZO REALE SENZA VINCOLI</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/mercedes-benz-gla-180-unico-proprietario-service-completo/</link>
-      <description>Mercedes-Benz Mercedes-Benz GLA 180 UNICO PROPRIETARIO – SERVICE COMPLETO – PREZZO REALE SENZA VINCOLI — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
-      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/06/www.autoccasionimilano.it - mercedes-benz-gla-180-unico-proprietario-service-completo-2.jpg</image_link>
-      <price>22850 EUR</price>
-      <availability>in stock</availability>
-      <condition>used</condition>
-      <auto:make>Mercedes-Benz</auto:make>
-      <auto:model>GLA 180 UNICO PROPRIETARIO – SERVICE COMPLETO – PREZZO REALE SENZA VINCOLI</auto:model>
-      <auto:year>2022</auto:year>
-      <auto:body_style>SUV</auto:body_style>
-      <auto:fuel_type>Diesel</auto:fuel_type>
-      <auto:transmission>Automatico</auto:transmission>
-      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
-      <auto:color>Nero</auto:color>
-      <auto:state_of_vehicle>used</auto:state_of_vehicle>
-      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
-      <auto:dealer_phone>+390248954311</auto:dealer_phone>
-      <auto:mileage>
-        <auto:value>120000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
