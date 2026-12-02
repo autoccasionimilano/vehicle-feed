@@ -4,7 +4,57 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Tue, 01 Dec 2026 22:56:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:17:53 +0000</lastBuildDate>
+    <item>
+      <id>45050</id>
+      <title>Audi A5 UNICO PROPRIETARIO – SERVICE COMPLETO</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/audi-a5-unico-proprietario-service-completo-2/</link>
+      <description>Audi Audi A5 UNICO PROPRIETARIO – SERVICE COMPLETO — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - audi-a5-unico-proprietario-service-completo-2.jpg</image_link>
+      <price>14990 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Audi</auto:make>
+      <auto:model>A5 UNICO PROPRIETARIO – SERVICE COMPLETO</auto:model>
+      <auto:year>2014</auto:year>
+      <auto:body_style>Berlina</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Bianco</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>125000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
+    <item>
+      <id>45001</id>
+      <title>BMW X3 TETTO APRIBILE – AUTOMATICO – XDRIVE</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/bmw-x3-tetto-apribile-automatico-xdrive/</link>
+      <description>Bmw BMW X3 TETTO APRIBILE – AUTOMATICO – XDRIVE — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bmw-x3-tetto-apribile-automatico-xdrive-2.jpg</image_link>
+      <price>14390 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Bmw</auto:make>
+      <auto:model>BMW X3 TETTO APRIBILE – AUTOMATICO – XDRIVE</auto:model>
+      <auto:year>2016</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Quattro ruote (AWD/4WD)</auto:drivetrain>
+      <auto:color>Marrone / Beige</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>132000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>44887</id>
       <title>Kia Sportage UNICO PROPRIETARIO – HYBRID</title>
@@ -151,7 +201,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>15000</auto:value>
+        <auto:value>125000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
