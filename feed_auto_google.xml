@@ -4,7 +4,36 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Wed, 02 Dec 2026 23:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:14:26 +0000</lastBuildDate>
+    <item>
+      <title>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/bmw-x2-xdrive-service-bmw-automatica/</link>
+      <description>Bmw BMW X2 Xdrive – SERVICE BMW – AUTOMATICA — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <g:id>45105</g:id>
+      <g:store_code>12756304075837814277</g:store_code>
+      <g:link_template>https://www.autoccasionimilano.it/auto-usate-milano/bmw-x2-xdrive-service-bmw-automatica/?store={store_code}&amp;utm_source=google&amp;utm_medium=vehicle_ads</g:link_template>
+      <g:condition>used</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:vehicle_fulfillment>
+        <g:option>in_store</g:option>
+        <g:store_code>12756304075837814277</g:store_code>
+      </g:vehicle_fulfillment>
+      <g:google_product_category>916</g:google_product_category>
+      <g:image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-2.jpg</g:image_link>
+      <g:price>13490.00 EUR</g:price>
+      <g:sale_price>13490.00 EUR</g:sale_price>
+      <g:brand>Bmw</g:brand>
+      <g:make>Bmw</g:make>
+      <g:model>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</g:model>
+      <g:year>2018</g:year>
+      <g:date_first_registered>2018-04</g:date_first_registered>
+      <g:mileage>149000 km</g:mileage>
+      <g:body_style>suv</g:body_style>
+      <g:fuel_type>diesel</g:fuel_type>
+      <g:transmission>automatic</g:transmission>
+      <g:color>Nero</g:color>
+      <g:item_group_id>bmw</g:item_group_id>
+    </item>
     <item>
       <title>Audi A5 UNICO PROPRIETARIO – SERVICE COMPLETO</title>
       <link>https://www.autoccasionimilano.it/auto-usate-milano/audi-a5-unico-proprietario-service-completo-2/</link>
@@ -228,7 +257,7 @@
       <g:brand>Toyota</g:brand>
       <g:make>Toyota</g:make>
       <g:model>Yaris NEOPATENTATI – BENZINA – AREA B MILANO</g:model>
-      <g:mileage>125000 km</g:mileage>
+      <g:mileage>14900 km</g:mileage>
       <g:body_style>city_car</g:body_style>
       <g:fuel_type>gasoline</g:fuel_type>
       <g:transmission>manual</g:transmission>

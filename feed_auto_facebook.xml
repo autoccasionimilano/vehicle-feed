@@ -4,7 +4,32 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Wed, 02 Dec 2026 23:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:14:26 +0000</lastBuildDate>
+    <item>
+      <id>45105</id>
+      <title>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/bmw-x2-xdrive-service-bmw-automatica/</link>
+      <description>Bmw BMW X2 Xdrive – SERVICE BMW – AUTOMATICA — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-2.jpg</image_link>
+      <price>13490 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Bmw</auto:make>
+      <auto:model>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</auto:model>
+      <auto:year>2018</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Quattro ruote (AWD/4WD)</auto:drivetrain>
+      <auto:color>Nero</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>149000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>45050</id>
       <title>Audi A5 UNICO PROPRIETARIO – SERVICE COMPLETO</title>
@@ -201,7 +226,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>125000</auto:value>
+        <auto:value>14900</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
