@@ -4,7 +4,57 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Tue, 08 Dec 2026 22:13:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:36:01 +0000</lastBuildDate>
+    <item>
+      <id>45331</id>
+      <title>Volvo XC60 SERVICE COMPLETO – AUTOMATICO</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/volvo-xc60-service-completo-automatico/</link>
+      <description>Volvo Volvo XC60 SERVICE COMPLETO – AUTOMATICO — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-85.jpg</image_link>
+      <price>19690 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Volvo</auto:make>
+      <auto:model>XC60 SERVICE COMPLETO – AUTOMATICO</auto:model>
+      <auto:year>2021</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Bianco</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>167000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
+    <item>
+      <id>45289</id>
+      <title>Volkswagen Golf GTI SERVICE COMPLETO – AUTOMATICO</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/volkswagen-golf-gti-service-completo-automatico/</link>
+      <description>Volkswagen Volkswagen Golf GTI SERVICE COMPLETO – AUTOMATICO — Auto usata certificata. Garanzia 12 mesi inclusa. Benzina, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-44.jpg</image_link>
+      <price>14850 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Volkswagen</auto:make>
+      <auto:model>Golf GTI SERVICE COMPLETO – AUTOMATICO</auto:model>
+      <auto:year>2016</auto:year>
+      <auto:body_style>Berlina</auto:body_style>
+      <auto:fuel_type>Benzina</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Bianco</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>133000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>45105</id>
       <title>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</title>
@@ -226,7 +276,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>14900</auto:value>
+        <auto:value>167000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
