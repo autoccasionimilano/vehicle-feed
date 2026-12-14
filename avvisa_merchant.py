@@ -44,6 +44,20 @@ PAUSA         = int(os.environ.get("PAUSA", "60"))         # secondi tra un cont
 ATTESA_CACHE  = int(os.environ.get("ATTESA_CACHE", "600"))  # secondi dopo che il feed pubblico è aggiornato
 
 
+def nota_errore_github(testo):
+    """Scrive il motivo dell'errore come nota di GitHub Actions: si legge nella
+    pagina del giro anche senza accedere a GitHub (come in genera_feed_auto.py)."""
+    testo = str(testo).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    print(f"::error title=Merchant non avvisato::{testo}", flush=True)
+
+
+def fallito(motivo):
+    """Stampa il motivo, lo scrive come nota del giro e ritorna 1 (errore)."""
+    print(f"❌ MERCHANT NON AVVISATO: {motivo}")
+    nota_errore_github(motivo)
+    return 1
+
+
 def impronta(dati):
     return hashlib.sha256(dati).hexdigest()
 
@@ -97,13 +111,11 @@ def main():
     try:
         tok = token_accesso(chiave)
     except Exception as e:
-        print(f"❌ MERCHANT NON AVVISATO: chiave non valida ({type(e).__name__})")
-        return 1
+        return fallito(f"chiave non valida ({type(e).__name__})")
 
     letto = indirizzo_letto_da_merchant(tok)
     if letto is None:
-        print("❌ MERCHANT NON AVVISATO: impossibile leggere l'origine dati in Merchant")
-        return 1
+        return fallito("impossibile leggere l'origine dati in Merchant")
     if letto.rstrip("/").lower() != FEED_URL.rstrip("/").lower():
         print("ℹ️  Merchant legge un altro indirizzo, non questo archivio: nessun avviso")
         return 0
@@ -112,8 +124,7 @@ def main():
         atteso = impronta(f.read())
 
     if not aspetta_feed_pubblico(atteso):
-        print(f"❌ MERCHANT NON AVVISATO: dopo {ATTESA_MAX} s il feed pubblico non è ancora quello nuovo")
-        return 1
+        return fallito(f"dopo {ATTESA_MAX} s il feed pubblico non è ancora quello nuovo")
 
     # La cache di GitHub Pages dura fino a 600 s e Google può leggere da
     # un'altra copia: aspetto che scada anche quella.
@@ -123,14 +134,12 @@ def main():
     try:
         tok = token_accesso(chiave)
     except Exception as e:
-        print(f"❌ MERCHANT NON AVVISATO: chiave non valida ({type(e).__name__})")
-        return 1
+        return fallito(f"chiave non valida ({type(e).__name__})")
 
     try:
         r = requests.post(FETCH_URL, headers={"Authorization": f"Bearer {tok}"}, timeout=60)
     except requests.RequestException as e:
-        print(f"❌ MERCHANT NON AVVISATO: errore di rete ({type(e).__name__})")
-        return 1
+        return fallito(f"errore di rete ({type(e).__name__})")
     if r.status_code == 200:
         print("✅ Merchant avvisato: legge il feed adesso")
         return 0
@@ -141,8 +150,7 @@ def main():
             motivo = str(js["error"].get("status", ""))
     except ValueError:
         pass
-    print(f"❌ MERCHANT NON AVVISATO: risposta {r.status_code} {motivo}")
-    return 1
+    return fallito(f"risposta {r.status_code} {motivo}")
 
 
 if __name__ == "__main__":
