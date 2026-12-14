@@ -4,7 +4,57 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Sun, 13 Dec 2026 22:27:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:35:24 +0000</lastBuildDate>
+    <item>
+      <id>45433</id>
+      <title>Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/citroen-c1-frizione-nuova-neopatentati-unico-proprietario/</link>
+      <description>Citroen Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO — Auto usata certificata. Garanzia 12 mesi inclusa. Benzina, Manuale.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-146.jpg</image_link>
+      <price>3490 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Citroen</auto:make>
+      <auto:model>Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO</auto:model>
+      <auto:year>2007</auto:year>
+      <auto:body_style>City Car</auto:body_style>
+      <auto:fuel_type>Benzina</auto:fuel_type>
+      <auto:transmission>Manuale</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Nero</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>58000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
+    <item>
+      <id>45402</id>
+      <title>Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/fiat-tipo-distribuzione-eseguita-neopatentati/</link>
+      <description>Fiat Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Manuale.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-117.jpg</image_link>
+      <price>7690 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Fiat</auto:make>
+      <auto:model>Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</auto:model>
+      <auto:year>2017</auto:year>
+      <auto:body_style>Berlina</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Manuale</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Nero</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>80000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>45331</id>
       <title>Volvo XC60 SERVICE COMPLETO – AUTOMATICO</title>
@@ -52,31 +102,6 @@
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
         <auto:value>133000</auto:value>
-        <auto:unit>KM</auto:unit>
-      </auto:mileage>
-    </item>
-    <item>
-      <id>45105</id>
-      <title>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/bmw-x2-xdrive-service-bmw-automatica/</link>
-      <description>Bmw BMW X2 Xdrive – SERVICE BMW – AUTOMATICA — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
-      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-2.jpg</image_link>
-      <price>13490 EUR</price>
-      <availability>in stock</availability>
-      <condition>used</condition>
-      <auto:make>Bmw</auto:make>
-      <auto:model>BMW X2 Xdrive – SERVICE BMW – AUTOMATICA</auto:model>
-      <auto:year>2018</auto:year>
-      <auto:body_style>SUV</auto:body_style>
-      <auto:fuel_type>Diesel</auto:fuel_type>
-      <auto:transmission>Automatico</auto:transmission>
-      <auto:drivetrain>Quattro ruote (AWD/4WD)</auto:drivetrain>
-      <auto:color>Nero</auto:color>
-      <auto:state_of_vehicle>used</auto:state_of_vehicle>
-      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
-      <auto:dealer_phone>+390248954311</auto:dealer_phone>
-      <auto:mileage>
-        <auto:value>149000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
@@ -276,7 +301,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>167000</auto:value>
+        <auto:value>58000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
@@ -627,31 +652,6 @@
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
         <auto:value>51000</auto:value>
-        <auto:unit>KM</auto:unit>
-      </auto:mileage>
-    </item>
-    <item>
-      <id>39569</id>
-      <title>Fiat 500X UNICO PROPRIETARIO – NEOPATENTATI</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/fiat-500x-unico-proprietario-neopatentati/</link>
-      <description>Fiat Fiat 500X UNICO PROPRIETARIO – NEOPATENTATI — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Manuale.</description>
-      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/06/www.autoccasionimilano.it - fiat-500x-unico-proprietario-neopatentati-2.jpg</image_link>
-      <price>9890 EUR</price>
-      <availability>in stock</availability>
-      <condition>used</condition>
-      <auto:make>Fiat</auto:make>
-      <auto:model>500X UNICO PROPRIETARIO – NEOPATENTATI</auto:model>
-      <auto:year>2022</auto:year>
-      <auto:body_style>SUV</auto:body_style>
-      <auto:fuel_type>Diesel</auto:fuel_type>
-      <auto:transmission>Manuale</auto:transmission>
-      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
-      <auto:color>Bianco</auto:color>
-      <auto:state_of_vehicle>used</auto:state_of_vehicle>
-      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
-      <auto:dealer_phone>+390248954311</auto:dealer_phone>
-      <auto:mileage>
-        <auto:value>87000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
