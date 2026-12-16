@@ -4,7 +4,32 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Tue, 15 Dec 2026 22:36:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:49:49 +0000</lastBuildDate>
+    <item>
+      <id>45498</id>
+      <title>Alfa Romeo Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/alfa-romeo-stelvio-distribuzione-eseguita-service-completo-casa-madre/</link>
+      <description>Alfa Romeo Alfa Romeo Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-187.jpg</image_link>
+      <price>15590 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Alfa Romeo</auto:make>
+      <auto:model>Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE</auto:model>
+      <auto:year>2020</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Quattro ruote (AWD/4WD)</auto:drivetrain>
+      <auto:color>Grigio</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>120000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>45433</id>
       <title>Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO</title>
@@ -301,7 +326,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>58000</auto:value>
+        <auto:value>119000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
