@@ -4,7 +4,7 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:52:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:09:36 +0000</lastBuildDate>
     <item>
       <id>45498</id>
       <title>Alfa Romeo Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE</title>
@@ -52,31 +52,6 @@
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
         <auto:value>58000</auto:value>
-        <auto:unit>KM</auto:unit>
-      </auto:mileage>
-    </item>
-    <item>
-      <id>45402</id>
-      <title>Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/fiat-tipo-distribuzione-eseguita-neopatentati/</link>
-      <description>Fiat Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Manuale.</description>
-      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-117.jpg</image_link>
-      <price>7690 EUR</price>
-      <availability>in stock</availability>
-      <condition>used</condition>
-      <auto:make>Fiat</auto:make>
-      <auto:model>Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</auto:model>
-      <auto:year>2017</auto:year>
-      <auto:body_style>Berlina</auto:body_style>
-      <auto:fuel_type>Diesel</auto:fuel_type>
-      <auto:transmission>Manuale</auto:transmission>
-      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
-      <auto:color>Nero</auto:color>
-      <auto:state_of_vehicle>used</auto:state_of_vehicle>
-      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
-      <auto:dealer_phone>+390248954311</auto:dealer_phone>
-      <auto:mileage>
-        <auto:value>80000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>

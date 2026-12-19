@@ -4,7 +4,7 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:52:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:09:36 +0000</lastBuildDate>
     <item>
       <title>Alfa Romeo Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE</title>
       <link>https://www.autoccasionimilano.it/auto-usate-milano/alfa-romeo-stelvio-distribuzione-eseguita-service-completo-casa-madre/</link>
@@ -62,35 +62,6 @@
       <g:transmission>manual</g:transmission>
       <g:color>Nero</g:color>
       <g:item_group_id>citroen</g:item_group_id>
-    </item>
-    <item>
-      <title>Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/fiat-tipo-distribuzione-eseguita-neopatentati/</link>
-      <description>Fiat Fiat Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Manuale.</description>
-      <g:id>45402</g:id>
-      <g:store_code>12756304075837814277</g:store_code>
-      <g:link_template>https://www.autoccasionimilano.it/auto-usate-milano/fiat-tipo-distribuzione-eseguita-neopatentati/?store={store_code}&amp;utm_source=google&amp;utm_medium=vehicle_ads</g:link_template>
-      <g:condition>used</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:vehicle_fulfillment>
-        <g:option>in_store</g:option>
-        <g:store_code>12756304075837814277</g:store_code>
-      </g:vehicle_fulfillment>
-      <g:google_product_category>916</g:google_product_category>
-      <g:image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-117.jpg</g:image_link>
-      <g:price>7690.00 EUR</g:price>
-      <g:sale_price>7690.00 EUR</g:sale_price>
-      <g:brand>Fiat</g:brand>
-      <g:make>Fiat</g:make>
-      <g:model>Tipo DISTRIBUZIONE ESEGUITA – NEOPATENTATI</g:model>
-      <g:year>2017</g:year>
-      <g:date_first_registered>2017-07</g:date_first_registered>
-      <g:mileage>80000 km</g:mileage>
-      <g:body_style>sedan</g:body_style>
-      <g:fuel_type>diesel</g:fuel_type>
-      <g:transmission>manual</g:transmission>
-      <g:color>Nero</g:color>
-      <g:item_group_id>fiat</g:item_group_id>
     </item>
     <item>
       <title>Volvo XC60 SERVICE COMPLETO – AUTOMATICO</title>
