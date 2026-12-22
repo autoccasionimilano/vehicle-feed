@@ -4,7 +4,57 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Mon, 21 Dec 2026 00:26:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:51:49 +0000</lastBuildDate>
+    <item>
+      <id>45630</id>
+      <title>Mazda CX-5 UNICO PROPRIETARIO – SERVICE COMPLETO – ULTERIORE SCONTO IN DESCRIZIONE</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/mazda-cx-5-unico-proprietario-service-completo-ulteriore-sconto-in-descrizione/</link>
+      <description>Mazda Mazda CX-5 UNICO PROPRIETARIO – SERVICE COMPLETO – ULTERIORE SCONTO IN DESCRIZIONE — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-280.jpg</image_link>
+      <price>19490 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Mazda</auto:make>
+      <auto:model>CX-5 UNICO PROPRIETARIO – SERVICE COMPLETO – ULTERIORE SCONTO IN DESCRIZIONE</auto:model>
+      <auto:year>2023</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Diesel</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Nero</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>82000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
+    <item>
+      <id>45578</id>
+      <title>CUPRA Formentor PLUG IN – UNICO PROPRIETARIO – ULTERIORE SCONTO IN DESCRIZIONE</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/cupra-formentor-plug-in-unico-proprietario-ulteriore-sconto-in-descrizione/</link>
+      <description>Cupra CUPRA Formentor PLUG IN – UNICO PROPRIETARIO – ULTERIORE SCONTO IN DESCRIZIONE — Auto usata certificata. Garanzia 12 mesi inclusa. Elettrica / Benzina, Automatico.</description>
+      <image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-232.jpg</image_link>
+      <price>17650 EUR</price>
+      <availability>in stock</availability>
+      <condition>used</condition>
+      <auto:make>Cupra</auto:make>
+      <auto:model>CUPRA Formentor PLUG IN – UNICO PROPRIETARIO – ULTERIORE SCONTO IN DESCRIZIONE</auto:model>
+      <auto:year>2021</auto:year>
+      <auto:body_style>SUV</auto:body_style>
+      <auto:fuel_type>Elettrica / Benzina</auto:fuel_type>
+      <auto:transmission>Automatico</auto:transmission>
+      <auto:drivetrain>Trazione Anteriore</auto:drivetrain>
+      <auto:color>Nero</auto:color>
+      <auto:state_of_vehicle>used</auto:state_of_vehicle>
+      <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
+      <auto:dealer_phone>+390248954311</auto:dealer_phone>
+      <auto:mileage>
+        <auto:value>123000</auto:value>
+        <auto:unit>KM</auto:unit>
+      </auto:mileage>
+    </item>
     <item>
       <id>45498</id>
       <title>Alfa Romeo Stelvio DISTRIBUZIONE ESEGUITA – SERVICE COMPLETO CASA MADRE</title>
@@ -301,7 +351,7 @@
       <auto:dealer_name>Auto Occasioni Milano</auto:dealer_name>
       <auto:dealer_phone>+390248954311</auto:dealer_phone>
       <auto:mileage>
-        <auto:value>119000</auto:value>
+        <auto:value>82000</auto:value>
         <auto:unit>KM</auto:unit>
       </auto:mileage>
     </item>
