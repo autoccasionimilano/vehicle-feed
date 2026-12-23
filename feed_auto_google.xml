@@ -4,7 +4,36 @@
     <title>Auto Occasioni Milano</title>
     <link>https://www.autoccasionimilano.it</link>
     <description>Feed auto usate — Auto Occasioni Milano</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:28:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:45:16 +0000</lastBuildDate>
+    <item>
+      <title>Peugeot 308 SERVICE COMPLETO – NAVIGATORE</title>
+      <link>https://www.autoccasionimilano.it/auto-usate-milano/peugeot-308-service-completo-navigatore/</link>
+      <description>Peugeot Peugeot 308 SERVICE COMPLETO – NAVIGATORE — Auto usata certificata. Garanzia 12 mesi inclusa. Diesel, Manuale.</description>
+      <g:id>45682</g:id>
+      <g:store_code>12756304075837814277</g:store_code>
+      <g:link_template>https://www.autoccasionimilano.it/auto-usate-milano/peugeot-308-service-completo-navigatore/?store={store_code}&amp;utm_source=google&amp;utm_medium=vehicle_ads</g:link_template>
+      <g:condition>used</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:vehicle_fulfillment>
+        <g:option>in_store</g:option>
+        <g:store_code>12756304075837814277</g:store_code>
+      </g:vehicle_fulfillment>
+      <g:google_product_category>916</g:google_product_category>
+      <g:image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-325.jpg</g:image_link>
+      <g:price>2490.00 EUR</g:price>
+      <g:sale_price>2490.00 EUR</g:sale_price>
+      <g:brand>Peugeot</g:brand>
+      <g:make>Peugeot</g:make>
+      <g:model>308 SERVICE COMPLETO – NAVIGATORE</g:model>
+      <g:year>2013</g:year>
+      <g:date_first_registered>2013-05</g:date_first_registered>
+      <g:mileage>250000 km</g:mileage>
+      <g:body_style>station_wagon</g:body_style>
+      <g:fuel_type>diesel</g:fuel_type>
+      <g:transmission>manual</g:transmission>
+      <g:color>Grigio</g:color>
+      <g:item_group_id>peugeot</g:item_group_id>
+    </item>
     <item>
       <title>Mazda CX-5 UNICO PROPRIETARIO – SERVICE COMPLETO – ULTERIORE SCONTO IN DESCRIZIONE</title>
       <link>https://www.autoccasionimilano.it/auto-usate-milano/mazda-cx-5-unico-proprietario-service-completo-ulteriore-sconto-in-descrizione/</link>
@@ -91,35 +120,6 @@
       <g:transmission>automatic</g:transmission>
       <g:color>Grigio</g:color>
       <g:item_group_id>alfa_romeo</g:item_group_id>
-    </item>
-    <item>
-      <title>Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO</title>
-      <link>https://www.autoccasionimilano.it/auto-usate-milano/citroen-c1-frizione-nuova-neopatentati-unico-proprietario/</link>
-      <description>Citroen Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO — Auto usata certificata. Garanzia 12 mesi inclusa. Benzina, Manuale.</description>
-      <g:id>45433</g:id>
-      <g:store_code>12756304075837814277</g:store_code>
-      <g:link_template>https://www.autoccasionimilano.it/auto-usate-milano/citroen-c1-frizione-nuova-neopatentati-unico-proprietario/?store={store_code}&amp;utm_source=google&amp;utm_medium=vehicle_ads</g:link_template>
-      <g:condition>used</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:vehicle_fulfillment>
-        <g:option>in_store</g:option>
-        <g:store_code>12756304075837814277</g:store_code>
-      </g:vehicle_fulfillment>
-      <g:google_product_category>916</g:google_product_category>
-      <g:image_link>https://www.autoccasionimilano.it/wp-content/uploads/2026/12/www.autoccasionimilano.it - bozza-automatica-146.jpg</g:image_link>
-      <g:price>3490.00 EUR</g:price>
-      <g:sale_price>3490.00 EUR</g:sale_price>
-      <g:brand>Citroen</g:brand>
-      <g:make>Citroen</g:make>
-      <g:model>Citroën C1 FRIZIONE NUOVA – NEOPATENTATI – UNICO PROPRIETARIO</g:model>
-      <g:year>2007</g:year>
-      <g:date_first_registered>2007-09</g:date_first_registered>
-      <g:mileage>58000 km</g:mileage>
-      <g:body_style>city_car</g:body_style>
-      <g:fuel_type>gasoline</g:fuel_type>
-      <g:transmission>manual</g:transmission>
-      <g:color>Nero</g:color>
-      <g:item_group_id>citroen</g:item_group_id>
     </item>
     <item>
       <title>Volvo XC60 SERVICE COMPLETO – AUTOMATICO</title>
@@ -402,7 +402,7 @@
       <g:brand>Toyota</g:brand>
       <g:make>Toyota</g:make>
       <g:model>Yaris NEOPATENTATI – BENZINA – AREA B MILANO</g:model>
-      <g:mileage>82000 km</g:mileage>
+      <g:mileage>250000 km</g:mileage>
       <g:body_style>city_car</g:body_style>
       <g:fuel_type>gasoline</g:fuel_type>
       <g:transmission>manual</g:transmission>
